@@ -1,0 +1,1 @@
+CREATE INDEX `idx_comments_case_created` ON `comments` (`case_id`,`created_at`);
